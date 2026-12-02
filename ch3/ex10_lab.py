@@ -6,7 +6,7 @@ num2 = int(input("Δώσε τον δεύτερο ακέραιο: "))
 num3 = int(input("Δώσε τον τρίτο ακέραιο: "))
 
 # Data processing
-average = (num1 + num2 + num3) / 3
+average = (num1 + num2 + num3) // 3
 
 # Data output
 print(f"Ο μέσος όρος των αριθμών είναι: {average}")
